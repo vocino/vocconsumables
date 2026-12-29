@@ -1,7 +1,10 @@
 # AGENTS.md
 
+World of Warcraft Forever addon.
+
 ## Code Map
 
+- `VocConsumables/` — application source
 - `tests/` — automated tests
 
 ## Conventions
