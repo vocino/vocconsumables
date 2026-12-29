@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: VocConsumables
+## Notes: Macros that always use the best potion, mana, food, drink, bandage, and scroll in your bags. (/vc)
+## Author: vocino
+## Version: 0.1.0
+## Category: Action Bars
+## IconTexture: Interface\Icons\INV_Potion_93
+## SavedVariables: VocConsumablesDB
+## OptionalDeps: Syndicator
+## AddonCompartmentFunc: VocConsumables_CompartmentClick
+## AddonCompartmentFuncOnEnter: VocConsumables_CompartmentEnter
+## AddonCompartmentFuncOnLeave: VocConsumables_CompartmentLeave
+## X-Website: https://github.com/vocino/vocconsumables
+## X-License: MIT
+
+Palette.lua
+Chat.lua
+Sounds.lua
+Inventory.lua
+Main.lua
+Data.lua
+Build.lua
+Scan.lua
